@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 88"><defs>
+<linearGradient id="a" x2="1" y2=".5"><stop stop-color="#002878"/><stop offset=".55" stop-color="#0756ec"/><stop offset="1" stop-color="#00acff"/></linearGradient>
+<linearGradient id="b" x1="0" y1="1" x2=".8" y2=".05"><stop stop-color="#013bbf"/><stop offset=".45" stop-color="#007af7"/><stop offset=".8" stop-color="#19edff"/><stop offset="1" stop-color="#05a6ff"/></linearGradient>
+<linearGradient id="c" x2=".8" y2=".4"><stop stop-color="#00baff"/><stop offset=".65" stop-color="#1234ae"/><stop offset="1" stop-color="#0656de"/></linearGradient>
+<linearGradient id="d" x1="0" y1="1" x2="1" y2=".2"><stop stop-color="#28edff"/><stop offset=".7" stop-color="#00a6ff"/><stop offset="1" stop-color="#1465ec"/></linearGradient></defs>
+<path fill="url(#a)" d="M115 14Q138 -4 141 16L142 86Q117 74 117 52Z"/>
+<path fill="url(#c)" d="M30 23Q50 -8 70 17L91 47Q98 73 74 78Q62 80 54 65Z"/>
+<path fill="url(#b)" d="M54 65Q63 73 76 53L108 10Q131 -13 141 16Q130 11 117 32L89 70Q71 91 54 65"/>
+<path fill="url(#d)" d="M1 78L34 18Q51 -5 69 17L76 28Q66 14 52 37L37 63Q29 81 1 78"/></svg>
